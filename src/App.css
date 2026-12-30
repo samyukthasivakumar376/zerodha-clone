@@ -1,0 +1,343 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s, transform 0.1s;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn-primary {
+  background: var(--blue);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: #2d68b0;
+}
+.btn-outline {
+  border: 1px solid var(--blue);
+  color: var(--blue);
+}
+.btn-outline:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+/* ---------- Module 2: Sticky navbar ---------- */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--heading);
+}
+.logo-mark {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: var(--blue);
+  color: #fff;
+}
+.nav-links ul {
+  display: flex;
+  gap: 28px;
+}
+.nav-links a {
+  color: var(--text);
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+.nav-links a:hover {
+  color: var(--blue);
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  color: var(--heading);
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 72px 0;
+}
+.hero-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+}
+.hero-copy {
+  flex: 1;
+}
+.hero-copy h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+.hero-copy p {
+  font-size: 1.15rem;
+  color: var(--text);
+  max-width: 480px;
+  margin-bottom: 28px;
+}
+.hero-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.hero-visual {
+  flex: 1;
+  max-width: 520px;
+}
+
+/* ---------- Stats ---------- */
+.stats {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 40px 0;
+}
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  text-align: center;
+}
+.stat strong {
+  display: block;
+  font-size: 2rem;
+  color: var(--blue);
+}
+.stat span {
+  color: var(--text-light);
+  font-size: 0.95rem;
+}
+
+/* ---------- Module 3: Sections and card grid ---------- */
+.section {
+  padding: 80px 0;
+}
+.section-soft {
+  background: var(--bg-soft);
+}
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+.section-sub {
+  text-align: center;
+  color: var(--text-light);
+  margin-bottom: 48px;
+}
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+.card-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+.card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 28px 24px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transform: translateY(-3px);
+}
+.card-icon {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+}
+.card p {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  padding: 80px 0;
+  text-align: center;
+}
+.cta-inner h2 {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.cta-inner p {
+  color: var(--text-light);
+  margin-bottom: 28px;
+}
+
+/* ---------- Module 4: Footer ---------- */
+.footer {
+  background: var(--bg-soft);
+  border-top: 1px solid var(--border);
+  padding: 56px 0 24px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+.footer-brand p {
+  margin-top: 14px;
+  color: var(--text-light);
+  font-size: 0.9rem;
+}
+.footer-col h4 {
+  margin-bottom: 14px;
+  font-size: 1rem;
+}
+.footer-col li {
+  margin-bottom: 8px;
+  font-size: 0.92rem;
+}
+.footer-col a:hover {
+  color: var(--blue);
+}
+.footer-legal {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+/* ---------- Module 4: Responsive breakpoints ---------- */
+@media (max-width: 992px) {
+  .hero-copy h1 {
+    font-size: 2.4rem;
+  }
+  .card-grid,
+  .card-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+  .nav-links {
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border-bottom: 1px solid var(--border);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .nav-links.open {
+    max-height: 320px;
+  }
+  .nav-links ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 20px 16px;
+  }
+  .nav-links li a {
+    display: block;
+    padding: 10px 0;
+  }
+  .hero {
+    padding: 48px 0;
+  }
+  .hero-inner {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-copy p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .section,
+  .cta {
+    padding: 56px 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-copy h1 {
+    font-size: 2rem;
+  }
+  .card-grid,
+  .card-grid-4,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .stat strong {
+    font-size: 1.6rem;
+  }
+}
+
+
+/* ---------- Pricing and accessibility polish ---------- */
+.pricing-grid {
+  max-width: 960px;
+  margin: 0 auto;
+}
+.pricing-note {
+  margin: 24px auto 0;
+  max-width: 760px;
+  color: var(--text-light);
+  font-size: 0.82rem;
+  text-align: center;
+}
+.nav-links a:focus-visible,
+.btn:focus-visible,
+.menu-toggle:focus-visible,
+.footer a:focus-visible {
+  outline: 3px solid rgba(56, 126, 209, 0.45);
+  outline-offset: 4px;
+  border-radius: 3px;
+}
+.menu-toggle {
+  min-width: 44px;
+  min-height: 44px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
